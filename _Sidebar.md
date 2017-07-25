@@ -1,2 +1,2 @@
- * [home](/)
- * [Sidebar Info](sidebar_info)
+ * [home](wiki/)
+ * [Sidebar Info](wiki/sidebar_info)
